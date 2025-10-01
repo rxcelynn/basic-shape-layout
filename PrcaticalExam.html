@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Layout - Pink Shades</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffe6f2;
+      color: #4a002f;
+    }
+
+    header {
+      background: #ff66a3; 
+      padding: 20px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.5em;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      background: #ff80bf; 
+    }
+
+    nav a {
+      padding: 15px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #ff4d94;
+    }
+
+    nav a:hover {
+      background: #ff3385;
+    }
+
+    .hero {
+      background: #ff99cc; 
+      padding: 60px;
+      text-align: center;
+      font-weight: bold;
+      color: #4a002f;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .content {
+      background: #ffb3d9;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .sidebar {
+      background: #ff99c2;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      padding: 20px;
+      background: #ffe6f2; 
+    }
+
+    .circle {
+      background: #ff66b2;
+      border-radius: 50%;
+      height: 80px;
+      width: 80px;
+    }
+
+    .cta {
+      background: #ff3385; 
+      padding: 30px;
+      text-align: center;
+      font-weight: bold;
+      color: white;
+    }
+
+    footer {
+      background: #cc0052;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+
+    @media (min-width: 700px) {
+      nav {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      nav a {
+        border-bottom: none;
+        border-right: 1px solid #ff4d94;
+      }
+
+      nav a:last-child {
+        border-right: none;
+      }
+
+      .layout {
+        grid-template-columns: 2fr 1fr;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .layout {
+        grid-template-columns: 2fr 1fr;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .gallery .circle {
+        height: 100px;
+        width: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Header</header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">Hero Section</section>
+
+  <main class="layout">
+    <section class="content">Main Content</section>
+    <aside class="sidebar">Sidebar</aside>
+  </main>
+
+  <section class="gallery">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </section>
+
+  <section class="cta">Call to Action</section>
+
+  <footer>Footer</footer>
+</body>
+</html>
